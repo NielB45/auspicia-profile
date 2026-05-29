@@ -1,0 +1,28 @@
+:root {
+    --primary: #1f2937;
+    --accent: #3b82f6;
+    --text: #111827;
+    --bg: #f9fafb;
+}
+body {
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+}
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+p  { font-size: 1rem; }
+
+@media (max-width: 768px) {
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.5rem; }
+}
